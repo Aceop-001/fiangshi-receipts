@@ -1,8 +1,8 @@
 {
- "receipt_hash": "d136b11e625a6f939f3911243c889d4ccabb9467437b27b5caa666d36cfbcb98",
+ "receipt_hash": "d68077722202bee8b81b6f015ea000025b7930dba62986b05ac95b9c0434dc5a",
  "chain_id": "e701244c51dd854cb1baebfa724822316f0501cbc57a1de8ee958cb43d556b32",
  "started_at": "2026-11-25T03:50:17.263Z",
- "count": 32,
+ "count": 33,
  "paid": 2,
  "settled": 1,
  "usd_settled": 0.05
